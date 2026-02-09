@@ -34,7 +34,7 @@ With a commitment to quality, transparency, and user-centric innovation, we turn
               </div>
               <a href="mailto:schrauberparksgermany@gmail.com" className="flex items-center gap-3 hover:text-white transition-colors">
                 <FiMail className="text-lg" />
-                <span>support@uixtechlabs.org</span>
+                <span>sgrknowledgefoundation.cloud</span>
               </a>
             </div>
           </div>
